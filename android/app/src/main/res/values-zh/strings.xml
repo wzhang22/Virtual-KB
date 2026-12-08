@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">随身键盘</string>
+
+    <string name="status_idle">尚未注册</string>
+    <string name="status_idle_detail">点击「注册键盘」，让本机出现在平板的可配对设备列表中。</string>
+    <string name="status_needs_permission">需要蓝牙权限</string>
+    <string name="status_needs_permission_detail">Android 需要蓝牙权限，才能把本机当作键盘使用。</string>
+    <string name="status_bluetooth_off">蓝牙未开启</string>
+    <string name="status_bluetooth_off_detail">请先开启蓝牙，然后重新注册键盘。</string>
+    <string name="status_registered">已注册，请在平板上配对</string>
+    <string name="status_registered_named">已注册，已配对 %1$s</string>
+    <string name="status_registered_detail">先在平板上完成配对，然后点击「连接平板」。</string>
+    <string name="status_connecting">正在连接 %1$s…</string>
+    <string name="status_connecting_detail">正在等待平板打开 HID 通道。</string>
+    <string name="status_connected">已连接 %1$s</string>
+    <string name="status_connected_detail">在平板上点一下输入框，然后在这里打字。</string>
+    <string name="status_error">出错：%1$s</string>
+    <string name="status_error_detail">键盘初始化失败，可以重试或查看排错指引。</string>
+    <string name="status_name_hint">平板上看到的名字是「%1$s」</string>
+    <string name="status_keep_alive_off">后台保活已关闭，点此开启；否则退到后台后平板就看不到本机</string>
+
+    <string name="error_no_bluetooth">此设备没有蓝牙硬件</string>
+    <string name="error_profile_proxy">无法连接蓝牙 HID 服务</string>
+    <string name="error_register_failed">注册失败：可能有其它蓝牙键盘应用正在占用</string>
+    <string name="error_invalid_sdp">HID 注册参数无效：%1$s</string>
+    <string name="error_not_registered">请先注册键盘再连接</string>
+    <string name="error_host_not_paired">该设备已与本机解除配对</string>
+    <string name="error_connect_failed">平板拒绝了连接请求</string>
+
+    <string name="action_grant">授予</string>
+    <string name="action_enable_bluetooth">开启蓝牙</string>
+    <string name="action_guide">指引</string>
+    <string name="action_close">关闭</string>
+    <string name="action_connect">连接平板</string>
+    <string name="action_connecting">正在连接…</string>
+    <string name="action_register">注册键盘</string>
+    <string name="action_retry">重试</string>
+    <string name="action_reregister">重新注册</string>
+    <string name="action_settings">设置</string>
+    <string name="action_bluetooth_settings">蓝牙设置</string>
+    <string name="action_open_app_settings">应用设置</string>
+    <string name="action_rename_phone">重命名</string>
+    <string name="action_restore_name">恢复原名</string>
+    <string name="action_unregister">停止键盘</string>
+
+    <string name="key_space">空格</string>
+
+    <string name="paired_devices_title">已配对设备</string>
+    <string name="paired_devices_empty">还没有已配对的设备。请先在平板上完成配对，然后点击右上角的刷新按钮。</string>
+    <string name="action_refresh_devices">刷新设备列表</string>
+    <string name="action_how_to_pair">如何配对</string>
+
+    <string name="host_picker_title">选择平板</string>
+    <string name="host_picker_message">选择要接收按键的平板。</string>
+    <string name="host_picker_empty">没有找到已配对的设备。请先在平板上打开「设置 → 蓝牙」，选择「%1$s」完成配对。</string>
+
+    <string name="quick_pair">快速配对</string>
+    <string name="quick_pair_title">快速配对</string>
+    <string name="quick_pair_message">在下面点选你的平板，平板上确认一次配对码，键盘就会自动连上。</string>
+    <string name="quick_pair_scanning">正在搜索附近的设备…</string>
+    <string name="quick_pair_empty">还没找到设备。请确认平板蓝牙已开启并靠近手机，然后重新扫描。</string>
+    <string name="quick_pair_rescan">重新扫描</string>
+    <string name="quick_pair_state_bonded">已配对</string>
+    <string name="quick_pair_state_bonding">配对中，请在平板上确认…</string>
+    <string name="quick_pair_state_pair">点按配对</string>
+    <string name="quick_pair_state_failed">配对失败，请重试</string>
+    <string name="quick_pair_error_scan_permission">Android 需要蓝牙扫描权限才能找到平板。</string>
+    <string name="quick_pair_error_bluetooth_off">本机蓝牙未开启。</string>
+    <string name="quick_pair_error_no_adapter">此设备没有蓝牙硬件。</string>
+    <string name="quick_pair_error_discovery">无法开始扫描，请关闭其它蓝牙应用后重试。</string>
+    <string name="quick_pair_error_location_off">Android 要求开启定位才能扫描设备。</string>
+
+    <string name="guide_title">配对指引</string>
+    <string name="guide_step_0">最快的办法：点「快速配对」，在列表里选中平板，然后在平板上确认配对码。</string>
+    <string name="guide_step_1">1. 请保留本应用的通知，或让应用保持在前台；否则 Android 会注销键盘注册。</string>
+    <string name="guide_step_2">2. 在平板上打开「设置 → 蓝牙」，选择「配对新设备」。</string>
+    <string name="guide_step_3">3. 在可用设备列表中选择「%1$s」。</string>
+    <string name="guide_name_note">键盘服务广播的名字是「%1$s」，但平板上列出的是本机的蓝牙名称「%2$s」。可以在设置里修改本机的蓝牙名称。</string>
+    <string name="guide_step_4">4. 确认配对码，然后在平板上点一下输入框。</string>
+    <string name="guide_step_5">5. 把平板输入法切换到中文拼音，然后在本机打字。</string>
+    <string name="guide_note">中文由平板端的输入法组合，本应用只发送原始按键。</string>
+    <string name="guide_troubleshoot_title">平板连不上怎么办</string>
+    <string name="guide_troubleshoot_1">平板列表里找不到键盘：请保留本应用的通知，并关闭其它蓝牙键盘应用（同一时间只能注册一个 HID 键盘）。</string>
+    <string name="guide_troubleshoot_2">列表里显示的名字不对：平板显示的是本机的蓝牙名称，可以在设置里把手机改成好认的名字。</string>
+    <string name="guide_troubleshoot_3">不弹出配对码：该平板可能不支持配对普通蓝牙键盘。</string>
+    <string name="guide_troubleshoot_4">打不出字：请在平板上点一下输入框，并把输入法切到中文拼音。</string>
+
+    <string name="settings_title">键盘设置</string>
+    <string name="settings_section_name">键盘名称</string>
+    <string name="settings_name_description">蓝牙 HID 服务对外广播的名字，会显示在已配对设备的详情里。</string>
+    <string name="settings_section_phone">平板上显示的名字</string>
+    <string name="settings_phone_hint">平板的蓝牙列表显示的是本机的蓝牙名称，而不是上面的键盘名称。</string>
+    <string name="settings_phone_name_label">新的蓝牙名称</string>
+    <string name="settings_phone_warning">重命名会改变本机在所有其他设备上的蓝牙名称。</string>
+    <string name="settings_section_diagnostics">状态诊断</string>
+    <string name="settings_diag_permission">蓝牙权限</string>
+    <string name="settings_diag_adapter">蓝牙适配器</string>
+    <string name="settings_diag_profile">HID 服务</string>
+    <string name="settings_diag_registration">键盘注册</string>
+    <string name="settings_diag_keep_alive">保活服务</string>
+    <string name="settings_diag_paired">已配对设备</string>
+    <string name="settings_keep_alive">在后台保持键盘注册</string>
+    <string name="settings_keep_alive_description">应用退到后台时 Android 会注销 HID 注册。这个通知能让键盘一直出现在平板的配对列表里。</string>
+
+    <string name="diag_yes">是</string>
+    <string name="diag_no">否</string>
+    <string name="diag_absent">不可用</string>
+    <string name="diag_on">已开启</string>
+    <string name="diag_off">已关闭</string>
+    <string name="diag_running">运行中</string>
+    <string name="diag_stopped">已停止</string>
+    <string name="diag_count">%1$d 个</string>
+
+    <string name="keep_alive_channel_name">键盘保活</string>
+    <string name="keep_alive_channel_description">应用退到后台时，保持蓝牙键盘注册不被注销。</string>
+    <string name="keep_alive_notification_title">随身键盘已注册</string>
+    <string name="keep_alive_notification_text">点击打开键盘。显示这个通知的时候，平板就能搜索并配对本机。</string>
+</resources>

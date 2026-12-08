@@ -1,0 +1,6 @@
+# Text files are normalised to LF in the repository.
+* text=auto
+
+# The wrapper scripts must keep the line endings their interpreter needs.
+android/gradlew text eol=lf
+android/gradlew.bat text eol=crlf

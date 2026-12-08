@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket Keyboard</string>
+
+    <string name="status_idle">Not registered</string>
+    <string name="status_idle_detail">Tap register so that the phone shows up in the pairing list of the tablet.</string>
+    <string name="status_needs_permission">Bluetooth permission is required</string>
+    <string name="status_needs_permission_detail">Android needs the Bluetooth permission before the phone can act as a keyboard.</string>
+    <string name="status_bluetooth_off">Bluetooth is switched off</string>
+    <string name="status_bluetooth_off_detail">Turn Bluetooth on, then register the keyboard again.</string>
+    <string name="status_registered">Registered — pair it on the tablet</string>
+    <string name="status_registered_named">Registered — %1$s is paired</string>
+    <string name="status_registered_detail">Pair the tablet first, then tap connect tablet.</string>
+    <string name="status_connecting">Connecting to %1$s…</string>
+    <string name="status_connecting_detail">Waiting for the tablet to open the HID channel.</string>
+    <string name="status_connected">Connected to %1$s</string>
+    <string name="status_connected_detail">Tap a text field on the tablet and type here.</string>
+    <string name="status_error">Error: %1$s</string>
+    <string name="status_error_detail">The keyboard could not be set up. Retry or read the troubleshooting notes.</string>
+    <string name="status_name_hint">The tablet lists this phone as “%1$s”</string>
+    <string name="status_keep_alive_off">Keep-alive is off — tap to enable, otherwise the tablet loses the keyboard in the background</string>
+
+    <string name="error_no_bluetooth">This device has no Bluetooth hardware</string>
+    <string name="error_profile_proxy">Could not connect to the Bluetooth HID service</string>
+    <string name="error_register_failed">Registration failed: another Bluetooth keyboard app may be running</string>
+    <string name="error_invalid_sdp">Invalid HID registration parameters: %1$s</string>
+    <string name="error_not_registered">Register the keyboard before connecting</string>
+    <string name="error_host_not_paired">That device is no longer paired with this phone</string>
+    <string name="error_connect_failed">The tablet refused the connection request</string>
+
+    <string name="action_grant">Allow</string>
+    <string name="action_enable_bluetooth">Turn on BT</string>
+    <string name="action_guide">Guide</string>
+    <string name="action_close">Close</string>
+    <string name="action_connect">Connect tablet</string>
+    <string name="action_connecting">Connecting…</string>
+    <string name="action_register">Register keyboard</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_reregister">Re-register</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_bluetooth_settings">Bluetooth settings</string>
+    <string name="action_open_app_settings">App settings</string>
+    <string name="action_rename_phone">Rename</string>
+    <string name="action_restore_name">Restore</string>
+    <string name="action_unregister">Stop keyboard</string>
+
+    <string name="key_space">Space</string>
+
+    <string name="paired_devices_title">Paired devices</string>
+    <string name="paired_devices_empty">No paired device found yet. Pair the tablet first, then tap the refresh button.</string>
+    <string name="action_refresh_devices">Refresh the device list</string>
+    <string name="action_how_to_pair">How to pair</string>
+
+    <string name="host_picker_title">Choose a tablet</string>
+    <string name="host_picker_message">Pick the tablet that should receive the key strokes.</string>
+    <string name="host_picker_empty">No paired device found. Pair the tablet first: open Settings → Bluetooth on the tablet and choose "%1$s".</string>
+
+    <string name="quick_pair">Quick pair</string>
+    <string name="quick_pair_title">Quick pairing</string>
+    <string name="quick_pair_message">Tap your tablet in the list below. The tablet only has to confirm the pairing code, and the keyboard connects on its own.</string>
+    <string name="quick_pair_scanning">Looking for nearby devices…</string>
+    <string name="quick_pair_empty">No device found yet. Make sure the Bluetooth of the tablet is on and the tablet is close to the phone, then scan again.</string>
+    <string name="quick_pair_rescan">Scan again</string>
+    <string name="quick_pair_state_bonded">Paired</string>
+    <string name="quick_pair_state_bonding">Pairing, confirm on the tablet…</string>
+    <string name="quick_pair_state_pair">Tap to pair</string>
+    <string name="quick_pair_state_failed">Pairing failed, try again</string>
+    <string name="quick_pair_error_scan_permission">Android needs the Bluetooth scan permission to look for the tablet.</string>
+    <string name="quick_pair_error_bluetooth_off">The Bluetooth of the phone is switched off.</string>
+    <string name="quick_pair_error_no_adapter">This device has no Bluetooth hardware.</string>
+    <string name="quick_pair_error_discovery">The scan could not be started. Close other Bluetooth apps and try again.</string>
+    <string name="quick_pair_error_location_off">Android needs the location to be switched on for the scan.</string>
+
+    <string name="guide_title">How to pair</string>
+    <string name="guide_step_0">Quickest way: tap "Quick pair", pick the tablet in the list and confirm the code on the tablet.</string>
+    <string name="guide_step_1">1. Keep the notification of this app, or leave the app in the foreground: Android drops the keyboard registration otherwise.</string>
+    <string name="guide_step_2">2. On the tablet open Settings → Bluetooth and choose \"Pair new device\".</string>
+    <string name="guide_step_3">3. In the list of available devices choose \"%1$s\".</string>
+    <string name="guide_name_note">The keyboard service is advertised as \"%1$s\", but the tablet lists this phone under its Bluetooth name \"%2$s\". You can change the Bluetooth name of the phone in the settings.</string>
+    <string name="guide_step_4">4. Accept the pairing code and then tap a text field on the tablet.</string>
+    <string name="guide_step_5">5. Switch the tablet to a Chinese Pinyin keyboard, then type here.</string>
+    <string name="guide_note">The tablet converts the pinyin into Chinese. This app only sends raw key presses.</string>
+    <string name="guide_troubleshoot_title">When the tablet does not connect</string>
+    <string name="guide_troubleshoot_1">The tablet does not list the keyboard: keep the notification of this app and close other Bluetooth keyboard apps, because only one HID keyboard can be registered at a time.</string>
+    <string name="guide_troubleshoot_2">The list shows a different name: the tablet shows the Bluetooth name of this phone. Rename the phone in the settings so that it is easy to recognise.</string>
+    <string name="guide_troubleshoot_3">No pairing code appears: the tablet cannot pair ordinary Bluetooth keyboards.</string>
+    <string name="guide_troubleshoot_4">Nothing is typed: tap a text field on the tablet and switch its input method to Chinese Pinyin.</string>
+
+    <string name="settings_title">Keyboard settings</string>
+    <string name="settings_section_name">Keyboard name</string>
+    <string name="settings_name_description">The name that the Bluetooth HID service broadcasts. It shows up in the details of the paired device.</string>
+    <string name="settings_section_phone">Name shown on the tablet</string>
+    <string name="settings_phone_hint">The Bluetooth list of the tablet shows the Bluetooth name of this phone, not the keyboard name above.</string>
+    <string name="settings_phone_name_label">New Bluetooth name</string>
+    <string name="settings_phone_warning">Renaming changes the Bluetooth name of this phone for every other device.</string>
+    <string name="settings_section_diagnostics">Diagnostics</string>
+    <string name="settings_diag_permission">Bluetooth permission</string>
+    <string name="settings_diag_adapter">Bluetooth adapter</string>
+    <string name="settings_diag_profile">HID service</string>
+    <string name="settings_diag_registration">Keyboard registration</string>
+    <string name="settings_diag_keep_alive">Keep-alive service</string>
+    <string name="settings_diag_paired">Paired devices</string>
+    <string name="settings_keep_alive">Keep the keyboard registered in the background</string>
+    <string name="settings_keep_alive_description">Android drops the HID registration when the app leaves the foreground. The notification keeps the keyboard in the pairing list of the tablet.</string>
+
+    <string name="diag_yes">Yes</string>
+    <string name="diag_no">No</string>
+    <string name="diag_absent">Not available</string>
+    <string name="diag_on">On</string>
+    <string name="diag_off">Off</string>
+    <string name="diag_running">Running</string>
+    <string name="diag_stopped">Stopped</string>
+    <string name="diag_count">%1$d</string>
+
+    <string name="keep_alive_channel_name">Keyboard keep-alive</string>
+    <string name="keep_alive_channel_description">Keeps the Bluetooth keyboard registered while the app is in the background.</string>
+    <string name="keep_alive_notification_title">随身键盘 is registered</string>
+    <string name="keep_alive_notification_text">Tap to open the keyboard. The tablet can pair with it while this notification is showing.</string>
+</resources>
